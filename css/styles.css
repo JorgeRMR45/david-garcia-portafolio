@@ -70,13 +70,12 @@ p, span, a {
 }
 
 
-/* estilos globales y tipografía */
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{height:100%}
 body{
   background:#000;
   color:#fff;
-  font-family: 'Oswald', sans-serif; /* fuente moderna usada en toda la página */
+  font-family: 'Oswald', sans-serif; 
   -webkit-font-smoothing:antialiased;
   -moz-osx-font-smoothing:grayscale;
 }
@@ -97,7 +96,6 @@ body{
 }
 
 
-/* HERO */
 .hero{
   position:relative;
   width:100%;
@@ -105,36 +103,31 @@ body{
   overflow:hidden;
 }
 
-/* VIDEOS (solo esta sección controla los videos) */
 .bg-video{
   position:absolute;
   inset:0;
   width:100%;
   height:100%;
   object-fit:cover;
-  z-index:1; /* base */
+  z-index:1; 
   -webkit-backface-visibility:hidden;
   backface-visibility:hidden;
 }
 
-/* video actual visible debajo del texto */
 .bg-video.active{
   z-index:2;
 }
 
-/* video entrante: empieza 'recortado' y crecerá con clip-path */
 .bg-video.next{
   z-index:3;
-  /* comienza totalmente recortado en la columna izquierda */
   clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
 }
 
-/* HERO TEXT (permanente, por encima de los videos) */
 .hero-text{
   position:absolute;
   left:5%;
   bottom:8%;
-  z-index:10; /* muy por encima para que no lo tape la animación */
+  z-index:10; 
   pointer-events:none;
   max-width:70%;
 }
@@ -149,7 +142,7 @@ body{
   text-transform:uppercase;
 }
 
-/* subtítulo más profesional */
+
 .hero-sub{
   font-size:1.15rem;
   color:rgba(255,255,255,0.92);
@@ -157,7 +150,7 @@ body{
   max-width:60ch;
 }
 
-/* TRANSICIÓN ENTRE PÁGINAS (overlay blanco con texto negro) */
+
 #page-transition{
   position:fixed;
   inset:0;
@@ -176,14 +169,14 @@ body{
   margin:0;
 }
 
-/* Responsive: reducir hero title en pantallas pequeñas */
+
 @media (max-width: 900px){
   .hero-text h1{ font-size:2.6rem; }
   .hero-sub{ font-size:0.95rem; }
   .hero-text { left:4%; bottom:6%; max-width:86%; }
 }
 
-/* PORTAFOLIO / ABOUT (estilos base para coherencia) */
+
 .portfolio, .about {
   padding: 120px 6% 80px;
   background:#000;
@@ -191,7 +184,7 @@ body{
   font-family: 'Oswald', sans-serif;
 }
 
-/* Estilos para las imágenes/vídeos en portfolio (si llegan a usarse) */
+
 .portfolio-video video{
   width:100%;
   height:60vh;
@@ -210,13 +203,10 @@ body{
   display:block;
 }
 
-/* pequeñas mejoras visuales en links del nav al pasar el rato */
 .navbar .navbar-nav span:hover{ opacity:0.88; transform: translateY(-1px); transition: 180ms; }
 
 
-/* =========================
-   PROJECTS / PORTFOLIO
-========================= */
+
 
 .projects-section{
   padding:140px 6% 80px;
@@ -277,9 +267,7 @@ body{
   letter-spacing:0.6px;
 }
 
-/* =========================
-   PROJECT DETAIL
-========================= */
+
 
 .project-detail{
   padding:140px 6% 80px;
@@ -315,9 +303,7 @@ body{
   object-fit:cover;
 }
 
-/* =========================
-   ABOUT
-========================= */
+
 
 .about-section{
   padding:140px 6% 80px;
@@ -376,17 +362,7 @@ body{
 
 
 
-/*pro?*/
-/*
-.project-gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  grid-auto-rows: 8px;
-  gap: 18px;
-  padding: 60px 0 120px;
-}
 
-/* Cada imagen */
 .project-gallery img {
   width: 100%;
   border-radius: 18px;
@@ -397,17 +373,12 @@ body{
   cursor: pointer;
 }
 
-/* Hover elegante */
 .project-gallery img:hover {
   transform: scale(1.03);
   box-shadow: 0 25px 60px rgba(0,0,0,.55);
 }
 
 
-
-/* =========================
-   FOOTER - Minimal / Profesional
-   ========================= */
 
 .site-footer{
   background:#050505;
@@ -464,7 +435,6 @@ body{
   text-align:right;
 }
 
-/* Contact + social links */
 .footer-link{
   display:inline-block;
   color:rgba(255,255,255,0.85);
@@ -475,7 +445,6 @@ body{
 
 .footer-link:hover{ opacity:0.92; text-decoration:underline; }
 
-/* bottom row */
 .footer-bottom{
   border-top: 1px solid rgba(255,255,255,0.03);
   margin-top:18px;
@@ -485,7 +454,6 @@ body{
   font-size:.85rem;
 }
 
-/* Responsive */
 @media (max-width:900px){
   .footer-inner{
     flex-direction:column;
@@ -515,7 +483,6 @@ body{
   pointer-events: none;
 }
 
-/* Fix imagen About: mostrar tamaño real sin recorte */
 .about-image img {
   width: 100%;
   height: auto;

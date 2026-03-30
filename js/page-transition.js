@@ -1,10 +1,7 @@
-// page-transition.js
-// Maneja la transición y la navegación entre páginas
 
 const transition = document.getElementById("page-transition");
 const transitionText = document.getElementById("transition-text");
 
-// ⚡ Base path automático para GitHub Pages
 const BASE_PATH = "/david-garcia/";
 
 function goTo(url, label) {
@@ -27,7 +24,6 @@ function goTo(url, label) {
   });
 }
 
-// al cargar la página, esconder overlay
 window.addEventListener("load", () => {
   if (!transition) return;
 
